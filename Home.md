@@ -1,1 +1,1 @@
-The documentation of GeneWeb is currently hosted at http://geneweb.tuxfamily.org/wiki/GeneWeb.
+The documentation of GeneWeb is currently hosted at https://geneweb.tuxfamily.org/wiki/GeneWeb.
