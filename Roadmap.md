@@ -1,3 +1,6 @@
+L'objectif de cette page est de présenter une liste des prochaines fonctionnalités (évolutions d'existant ou nouveautés) prévues pour Geneweb.
+
+
 ## Recherche avancée : optimisations prénoms / noms :
 
 - recherche sur tout ou partie des noms
@@ -23,6 +26,7 @@
 ## Exports gedcom / gw (optimisation) :
 
 - Export de tous les ascendants et collatéraux d'une personne souche
+- choix du nombre de générations à exporter
 
 ## Fusion d'individus (optimisation) :
 
