@@ -1,0 +1,1 @@
+The documentation of GeneWeb is currently hosted at https://geneweb.tuxfamily.org/
